@@ -30,6 +30,9 @@ local.properties
 *.war
 *.ear
 
+# Ignore Gradle distributions
+gradle/wrapper/dists/
+
 # NDK / C++ build
 obj/
 
