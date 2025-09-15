@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.android.tools.analytics-library",
+    "module": "crash",
+    "version": "30.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "crash-30.0.1.jar",
+          "url": "crash-30.0.1.jar",
+          "size": 13628,
+          "sha512": "382c9edd551f58343b64b3ed9acac8fc09088acd038831fe6aa2eafe76f445e0cc97e50e567c689937a949572552a89ae2d520e84e98f6f959c5108328b77a6f",
+          "sha256": "9f061f7f801c8be3981d4ee9e77b4a853bf40574d00d228eaa5b79c9ab269fb1",
+          "sha1": "5298c020fdf10d7b53526fb04c0b82490289c726",
+          "md5": "bf6cdcc139990a3d747e4761b36bb8f2"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.android.tools",
+          "module": "annotations",
+          "version": {
+            "requires": "30.0.1"
+          }
+        },
+        {
+          "group": "com.google.guava",
+          "module": "guava",
+          "version": {
+            "requires": "30.1-jre"
+          }
+        },
+        {
+          "group": "org.apache.httpcomponents",
+          "module": "httpmime",
+          "version": {
+            "requires": "4.5.6"
+          }
+        },
+        {
+          "group": "org.apache.httpcomponents",
+          "module": "httpcore",
+          "version": {
+            "requires": "4.4.10"
+          }
+        },
+        {
+          "group": "org.apache.httpcomponents",
+          "module": "httpclient",
+          "version": {
+            "requires": "4.5.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "crash-30.0.1.jar",
+          "url": "crash-30.0.1.jar",
+          "size": 13628,
+          "sha512": "382c9edd551f58343b64b3ed9acac8fc09088acd038831fe6aa2eafe76f445e0cc97e50e567c689937a949572552a89ae2d520e84e98f6f959c5108328b77a6f",
+          "sha256": "9f061f7f801c8be3981d4ee9e77b4a853bf40574d00d228eaa5b79c9ab269fb1",
+          "sha1": "5298c020fdf10d7b53526fb04c0b82490289c726",
+          "md5": "bf6cdcc139990a3d747e4761b36bb8f2"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "crash-30.0.1-javadoc.jar",
+          "url": "crash-30.0.1-javadoc.jar",
+          "size": 408770,
+          "sha512": "21c8ed51e677e50d11da01d43e90fac4f262e1c99cfb07d4d0bc2a50ca90cd45d8054636f6877af95a8bffc4526da5448619175536217b3a5aed382a93508d4a",
+          "sha256": "c5c98b415aca6e3174a3935ebaacf3cf65f8dc2d97f8235162ee78b08ddc37ce",
+          "sha1": "43718334f9416f51e1e56b645eba7e7eeea58dbd",
+          "md5": "64911b1de0de6763246e5146805052d8"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "crash-30.0.1-sources.jar",
+          "url": "crash-30.0.1-sources.jar",
+          "size": 10684,
+          "sha512": "af2374ab9dd969d6b93e7515fcfe22eae224e775ef1549a46d8fd44ee3e13a9f158d8f7fcebe655a25c025ea7e2d9c2aa8851f57973e9f47c5d14f84ee165163",
+          "sha256": "4463cc1d3fbd558e7e5094486e822094b8c683ef54e75e0b16cf3f1c61f28cce",
+          "sha1": "4182fa663ab5ae82cc9b4d1fb9fdd71a1e5c3303",
+          "md5": "81e340cf02ce08b1f393a36e00ca42e0"
+        }
+      ]
+    }
+  ]
+}

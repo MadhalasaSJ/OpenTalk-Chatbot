@@ -1,0 +1,109 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.android.tools.utp",
+    "module": "android-device-provider-gradle-proto",
+    "version": "30.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "android-device-provider-gradle-proto-30.0.1.jar",
+          "url": "android-device-provider-gradle-proto-30.0.1.jar",
+          "size": 38003,
+          "sha512": "62a8adef8947576d35401303d0bdd39ebbf505ba83c4068fcfd65bc86038efee6fb2855d5798d104717fb66a125fee00933c57273d20400e8e976b963065a9fa",
+          "sha256": "e864d05138b6e6f5dde99343ad5995d060b97ef4c9bebb5f6606bd6f12f7b995",
+          "sha1": "5383c4a3731d69b7372d0cc7172c1b1c0b553099",
+          "md5": "a0fdee6e8b9bcd0174a2b4be8d4f36db"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-java",
+          "version": {
+            "requires": "3.10.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "android-device-provider-gradle-proto-30.0.1.jar",
+          "url": "android-device-provider-gradle-proto-30.0.1.jar",
+          "size": 38003,
+          "sha512": "62a8adef8947576d35401303d0bdd39ebbf505ba83c4068fcfd65bc86038efee6fb2855d5798d104717fb66a125fee00933c57273d20400e8e976b963065a9fa",
+          "sha256": "e864d05138b6e6f5dde99343ad5995d060b97ef4c9bebb5f6606bd6f12f7b995",
+          "sha1": "5383c4a3731d69b7372d0cc7172c1b1c0b553099",
+          "md5": "a0fdee6e8b9bcd0174a2b4be8d4f36db"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "android-device-provider-gradle-proto-30.0.1-javadoc.jar",
+          "url": "android-device-provider-gradle-proto-30.0.1-javadoc.jar",
+          "size": 444345,
+          "sha512": "e53f99811eec304ee0c4bc609c33e120b7d5527b0c6e7016a90939294697007489db0bc482e97972d1fb752f5e585b1ef177b2f17a5ea06ba5fb2a57e4a0cefc",
+          "sha256": "2a3e51f6c2a480eb3a692e600a383a1e3b1c27082ef3227eb07c13630a75455a",
+          "sha1": "4142d270c523a47649d3abbf1eff75cfe5c6663a",
+          "md5": "acb19ce6306766df91937f5f0e449734"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "android-device-provider-gradle-proto-30.0.1-sources.jar",
+          "url": "android-device-provider-gradle-proto-30.0.1-sources.jar",
+          "size": 16990,
+          "sha512": "adcb8dcf394f7704610b1ba87f50ac43c123f29c868abf8c2fdb231d789a71cd981da626c977ef05db1290a3345a9f1f64d9355d52cb754a8db7d8273cbb4915",
+          "sha256": "3b5270f128aafb420e998bb34094679a3ab49fe5024a03aee61119c5047150a5",
+          "sha1": "7e151673b8f39d5c7584ef38c7287f5af9c01565",
+          "md5": "6e60b276ad4c282001b15aad9bceb6c5"
+        }
+      ]
+    }
+  ]
+}

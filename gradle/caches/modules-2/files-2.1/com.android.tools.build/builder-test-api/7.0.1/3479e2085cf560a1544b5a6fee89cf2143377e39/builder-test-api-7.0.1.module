@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.android.tools.build",
+    "module": "builder-test-api",
+    "version": "7.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "builder-test-api-7.0.1.jar",
+          "url": "builder-test-api-7.0.1.jar",
+          "size": 15465,
+          "sha512": "8eca6a1ef9c6ffe7901d464a8fe7b5ecabb7266e680b3455f33c29c89ecae6025c2ae3950dd4c4539edebc2d5314fd55315a6f7d0bdca21ff587f07bae33178b",
+          "sha256": "10e5dd7e280d5540707bb026ae0d17da1efe478d5737e9f1a4359b84e4bd4461",
+          "sha1": "0c9ed31491947a1972af476a6009c69fb8409704",
+          "md5": "cbd4f6ec05dc29272ac03769b7951535"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.android.tools.ddms",
+          "module": "ddmlib",
+          "version": {
+            "requires": "30.0.1"
+          }
+        },
+        {
+          "group": "com.android.tools",
+          "module": "annotations",
+          "version": {
+            "requires": "30.0.1"
+          }
+        },
+        {
+          "group": "com.android.tools",
+          "module": "common",
+          "version": {
+            "requires": "30.0.1"
+          }
+        },
+        {
+          "group": "com.google.guava",
+          "module": "guava",
+          "version": {
+            "requires": "30.1-jre"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "builder-test-api-7.0.1.jar",
+          "url": "builder-test-api-7.0.1.jar",
+          "size": 15465,
+          "sha512": "8eca6a1ef9c6ffe7901d464a8fe7b5ecabb7266e680b3455f33c29c89ecae6025c2ae3950dd4c4539edebc2d5314fd55315a6f7d0bdca21ff587f07bae33178b",
+          "sha256": "10e5dd7e280d5540707bb026ae0d17da1efe478d5737e9f1a4359b84e4bd4461",
+          "sha1": "0c9ed31491947a1972af476a6009c69fb8409704",
+          "md5": "cbd4f6ec05dc29272ac03769b7951535"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "builder-test-api-7.0.1-javadoc.jar",
+          "url": "builder-test-api-7.0.1-javadoc.jar",
+          "size": 427609,
+          "sha512": "9451055155a67a7e6578083397c219b03182d956ab3d48db34ad9559421dcabe8df805dace38490c8ac4cf644dfd7bfc8d1c8fc298dec58ae95107f5bb3818ea",
+          "sha256": "7227c3b39ec15f3500b2e18b631dc8b2281e163b318aa9d6fe54dc240c691ec2",
+          "sha1": "38c48852b5303477277e616daaf21e3713b0e12a",
+          "md5": "6b35cfa129967c429ea31ce6275ee838"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "builder-test-api-7.0.1-sources.jar",
+          "url": "builder-test-api-7.0.1-sources.jar",
+          "size": 13590,
+          "sha512": "8a597edc41b7527fa5e7385f26afdadaa030664427e493b6af51779062dc82bb264d62998bcf2d61f72a2b351fdf10634d2af94f12274cc5a33ca7eec3752fb8",
+          "sha256": "3a6540250f2d9b7ae59947da7e0542c7ba79a6da054d97cf9e87da663535f644",
+          "sha1": "7c9ab797dc54e4ba5abc196ba1b452055f11ef01",
+          "md5": "725069762f6f2e24f628ee24731d9d81"
+        }
+      ]
+    }
+  ]
+}

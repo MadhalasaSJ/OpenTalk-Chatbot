@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.android.tools",
+    "module": "annotations",
+    "version": "30.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "annotations-30.0.1.jar",
+          "url": "annotations-30.0.1.jar",
+          "size": 10302,
+          "sha512": "e21dbd60611bbee3cbf0e428bbf44e94042cc6d4aa7eb56f34b1f7fd751e30a5a8bba86e82e674e652893ae473d8e036ab292ad3061a270946b8d3b35db3be64",
+          "sha256": "3de85ff04b79871d2a6635e9ac043a3f30891b01d77add5b31240e408af08d10",
+          "sha1": "e0698608e65395714f85289339082ca39802ad57",
+          "md5": "3c612c4e3180686178e423d0cacceffc"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "annotations-30.0.1.jar",
+          "url": "annotations-30.0.1.jar",
+          "size": 10302,
+          "sha512": "e21dbd60611bbee3cbf0e428bbf44e94042cc6d4aa7eb56f34b1f7fd751e30a5a8bba86e82e674e652893ae473d8e036ab292ad3061a270946b8d3b35db3be64",
+          "sha256": "3de85ff04b79871d2a6635e9ac043a3f30891b01d77add5b31240e408af08d10",
+          "sha1": "e0698608e65395714f85289339082ca39802ad57",
+          "md5": "3c612c4e3180686178e423d0cacceffc"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "annotations-30.0.1-javadoc.jar",
+          "url": "annotations-30.0.1-javadoc.jar",
+          "size": 424107,
+          "sha512": "cea773a001600c7c577ffecadfe8d5b08dfc627cdf47e93f3698d154c03e7d583fae49020e0988a491e07f900f88ea6977adfa71cbd5a480ef6bbcc680f365ca",
+          "sha256": "50e03adacce65cdc3da32091a5e11c810af2ccc6a327a69cf83330d1eb50e194",
+          "sha1": "d073fecf08fa4f567c1d5419a37adee92e3099d8",
+          "md5": "f1c329fd9d847bc4b356a7b4644af509"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "annotations-30.0.1-sources.jar",
+          "url": "annotations-30.0.1-sources.jar",
+          "size": 13987,
+          "sha512": "87c10a67523b2a2e69b1aaa022f1374f4b620b22ae8060ab88a2e0a5ae369326baede9d5adb1d3d335d0ba8639f04779ab0831037c4330e540da8efdb4c322c4",
+          "sha256": "064f2c09e406b29baf13f9c864071b0da2f639ffe4ae62e5144d79b2c78b2dbe",
+          "sha1": "4209d0dc436f87402ce94c0bbe95f34412a6dd43",
+          "md5": "8b239d915512fd3dc535cfe419ab5836"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.android.tools.layoutlib",
+    "module": "layoutlib-api",
+    "version": "30.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "layoutlib-api-30.0.1.jar",
+          "url": "layoutlib-api-30.0.1.jar",
+          "size": 114187,
+          "sha512": "643cb94157fc07849482d6a459220b13bf6c3a59958e183fd95b969dd287a6f992b9a3ce73485f6f8f0c5b17b73a3f96fb4e7b4e3f4949c1e61664aa2bbf6550",
+          "sha256": "682c58516155eae1cf81ecfd35e23caef03b29a712d76144d0ff7d6c09180bc6",
+          "sha1": "816ba81bf634441b1c5855bb14567893aaf5c530",
+          "md5": "f53c70e2f61489a166b7a6db9f1bbae1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.android.tools",
+          "module": "common",
+          "version": {
+            "requires": "30.0.1"
+          }
+        },
+        {
+          "group": "net.sf.kxml",
+          "module": "kxml2",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "com.android.tools",
+          "module": "annotations",
+          "version": {
+            "requires": "30.0.1"
+          }
+        },
+        {
+          "group": "org.jetbrains",
+          "module": "annotations",
+          "version": {
+            "requires": "13.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "layoutlib-api-30.0.1.jar",
+          "url": "layoutlib-api-30.0.1.jar",
+          "size": 114187,
+          "sha512": "643cb94157fc07849482d6a459220b13bf6c3a59958e183fd95b969dd287a6f992b9a3ce73485f6f8f0c5b17b73a3f96fb4e7b4e3f4949c1e61664aa2bbf6550",
+          "sha256": "682c58516155eae1cf81ecfd35e23caef03b29a712d76144d0ff7d6c09180bc6",
+          "sha1": "816ba81bf634441b1c5855bb14567893aaf5c530",
+          "md5": "f53c70e2f61489a166b7a6db9f1bbae1"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "layoutlib-api-30.0.1-javadoc.jar",
+          "url": "layoutlib-api-30.0.1-javadoc.jar",
+          "size": 749923,
+          "sha512": "a9f7d4aafbf919aa5010f4ff103ea2158bc9bf6c1c9fe3035e0589433ad53161ef805321f1626c33e17fb89fdcc0802f5be087fe5711bd9f0de72a191c7dc0dc",
+          "sha256": "d09bccfa54bf7f51615fe81c574478c3f3bffed1df79feca070f0a0b7bf769d9",
+          "sha1": "27299812c8cfb1879f06aff40e33cc34ea32931a",
+          "md5": "3f846df8224435861a18ae8f4f5faa5e"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "layoutlib-api-30.0.1-sources.jar",
+          "url": "layoutlib-api-30.0.1-sources.jar",
+          "size": 107725,
+          "sha512": "dae7a4ba35afae21d8c1f1b97ea0c9b969ae7c8c94bd2160703d7539fb92a30bb7bec6601458c9e227f8c1148db73ad6d152b1aa842d8fba52383aff4e9370df",
+          "sha256": "592c12d7acf1877a5903d044b00f00ecbf06f7fa9f179e83026dcf8b20441b0a",
+          "sha1": "20d7c7bb8f63a3cc26f7142e4d16c67e8a6b925a",
+          "md5": "0d77bfe6ebbfcc449c3cb948a274a43e"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.android.tools.ddms",
+    "module": "ddmlib",
+    "version": "30.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "ddmlib-30.0.1.jar",
+          "url": "ddmlib-30.0.1.jar",
+          "size": 557054,
+          "sha512": "1d2494ae4454c80bb2e0c971b8a671e90a53b82215df9e6b22dc813b8eee6b8ccafd3de8e61f00e4e39a4fd8f21c2086c19ad7ba3411c73836215aedb4b2a9eb",
+          "sha256": "9f7f7780122b0011e78126bfd53588221e23f48c194bd0cb6617540fec3710dd",
+          "sha1": "92a5e58cd4ec84a2cfb10972469956ba9176d472",
+          "md5": "cb1683af0d7ac3f30b942e7f6a4fd46a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.android.tools",
+          "module": "common",
+          "version": {
+            "requires": "30.0.1"
+          }
+        },
+        {
+          "group": "net.sf.kxml",
+          "module": "kxml2",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-java",
+          "version": {
+            "requires": "3.10.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ddmlib-30.0.1.jar",
+          "url": "ddmlib-30.0.1.jar",
+          "size": 557054,
+          "sha512": "1d2494ae4454c80bb2e0c971b8a671e90a53b82215df9e6b22dc813b8eee6b8ccafd3de8e61f00e4e39a4fd8f21c2086c19ad7ba3411c73836215aedb4b2a9eb",
+          "sha256": "9f7f7780122b0011e78126bfd53588221e23f48c194bd0cb6617540fec3710dd",
+          "sha1": "92a5e58cd4ec84a2cfb10972469956ba9176d472",
+          "md5": "cb1683af0d7ac3f30b942e7f6a4fd46a"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ddmlib-30.0.1-javadoc.jar",
+          "url": "ddmlib-30.0.1-javadoc.jar",
+          "size": 1202007,
+          "sha512": "872607d292762a4221160f5495ceabf2ce2066c31479b969c64d4a0b24f74646d747a2e0eef2c6917cfc4e9372b60fc859ce5467cc27110372d5fb73d3fd22c2",
+          "sha256": "b17e2c30c3501f586b058a0a93c9278292042459db9bc7e46a45ffdf5b7158f9",
+          "sha1": "7cf87ffa258012d93ef563246ed88b68aa65804d",
+          "md5": "80fb73c1580b7842f4bb4c06e00ec83b"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ddmlib-30.0.1-sources.jar",
+          "url": "ddmlib-30.0.1-sources.jar",
+          "size": 694006,
+          "sha512": "d57a7cf663573e6c249d77c351cea9dd2cd3d5577f6a66085cceb8194dcc0f5df9edcbadea3f79c1781c2998f51adfd04803f03ecb08b0c57ab40511f0d61029",
+          "sha256": "d95897c06c18628d358b0496fe6c3f83c49300997ad94f6f540972e354c7a61a",
+          "sha1": "cddbf55da519d6b98e3182173c5dfa915ac472aa",
+          "md5": "b555d1eae6535efd0372c5abff9f5ef3"
+        }
+      ]
+    }
+  ]
+}

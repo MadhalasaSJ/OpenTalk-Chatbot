@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "498417508293",
+    "project_id": "chatbot-e7073",
+    "storage_bucket": "chatbot-e7073.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498417508293:android:911299a55be793611eb5ac",
+        "android_client_info": {
+          "package_name": "com.example.chatbot"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "498417508293-pcdhq6rqt4iaeak8gqaomq95r9p7qtvi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiIM81Pr44wwalZ8ajoBeoqAfZumXVkLs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "498417508293-pcdhq6rqt4iaeak8gqaomq95r9p7qtvi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

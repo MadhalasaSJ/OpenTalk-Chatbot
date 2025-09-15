@@ -1,0 +1,15 @@
+android.support.multidex.BuildConfig
+android.support.multidex.MultiDex
+android.support.multidex.MultiDex$V14
+android.support.multidex.MultiDex$V14$ElementConstructor
+android.support.multidex.MultiDex$V14$ICSElementConstructor
+android.support.multidex.MultiDex$V14$JBMR11ElementConstructor
+android.support.multidex.MultiDex$V14$JBMR2ElementConstructor
+android.support.multidex.MultiDex$V19
+android.support.multidex.MultiDex$V4
+android.support.multidex.MultiDexApplication
+android.support.multidex.MultiDexExtractor
+android.support.multidex.MultiDexExtractor$1
+android.support.multidex.MultiDexExtractor$ExtractedDex
+android.support.multidex.ZipUtil
+android.support.multidex.ZipUtil$CentralDirectory

@@ -1,0 +1,109 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.android.tools",
+    "module": "dvlib",
+    "version": "30.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "dvlib-30.0.1.jar",
+          "url": "dvlib-30.0.1.jar",
+          "size": 47078,
+          "sha512": "5faf09e50513643f852bc1f6a16592edbdf89b8964ae2cb68ad6b9d2addf835f5952816e0c67689f282b629c8b6892f962328e88f4558aae2c4ec3f5f5f428fd",
+          "sha256": "bbcf33e21b67857963ae10fec0422a4b48de40a4823de69c3f58c363fdb804a8",
+          "sha1": "59aa971eac1cedc7db3c4ddb168f9601c732e9c9",
+          "md5": "03fa186ba23359b7e059914bbc16356c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.android.tools",
+          "module": "common",
+          "version": {
+            "requires": "30.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dvlib-30.0.1.jar",
+          "url": "dvlib-30.0.1.jar",
+          "size": 47078,
+          "sha512": "5faf09e50513643f852bc1f6a16592edbdf89b8964ae2cb68ad6b9d2addf835f5952816e0c67689f282b629c8b6892f962328e88f4558aae2c4ec3f5f5f428fd",
+          "sha256": "bbcf33e21b67857963ae10fec0422a4b48de40a4823de69c3f58c363fdb804a8",
+          "sha1": "59aa971eac1cedc7db3c4ddb168f9601c732e9c9",
+          "md5": "03fa186ba23359b7e059914bbc16356c"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "dvlib-30.0.1-javadoc.jar",
+          "url": "dvlib-30.0.1-javadoc.jar",
+          "size": 403919,
+          "sha512": "9560a846b9e1fb1c1ffb7991c8cf2576b6e38950b66ea466f52ff20d7faae7b7da86ea325283875f128a320a8aeafb93448c2152c176d1f3c90535549effacbe",
+          "sha256": "d34affda0e66cf3563b282700dbf8baf72db19e75918a86c011f6891162920c4",
+          "sha1": "2a051141554127840bbdbe737d52f4aa63ac9262",
+          "md5": "b4f9de850c33fd5e7d6ef9329bf3b608"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "dvlib-30.0.1-sources.jar",
+          "url": "dvlib-30.0.1-sources.jar",
+          "size": 44377,
+          "sha512": "07f4522e215dfca9b8dfdf9edf0e738b71240b63ed0a7b0c316c8ab35a4e3f0d75ae17d13abec71f5943c88d16d1d64cf2a0a677e07712f01b4939a79234ea57",
+          "sha256": "f691275b0ea3f8130b0588dffc70f84cb1fad6c53293bb52ab797384aaab26de",
+          "sha1": "6ca074e617b1a46300e559ab343752cb110dc6f3",
+          "md5": "0a84ca53f2c5bd5d0aa8af3fedf5cb0f"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# APK / app bundles
+*.apk
+*.ap_ 
+*.aab
+
+# ART/Dalvik VM files
+*.dex
+
+# Java class files
+*.class
+
+# Generated binary files
+*.jar
+*.war
+*.ear
+
+# NDK / C++ build
+obj/
+
+# IntelliJ/Android Studio misc
+.idea/caches/
+.idea/libraries/
+.idea/shelf/
+.idea/tasks.xml
+.idea/dictionaries/
+.idea/httpRequests/
+.idea/assetWizardSettings.xml
+
+# Gradle wrapper logs
+.gradle/
+.gradle/*
+
+# Keystore files (if you generate signing keys locally)
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Windows / macOS system files
+Thumbs.db
+.DS_Store
+

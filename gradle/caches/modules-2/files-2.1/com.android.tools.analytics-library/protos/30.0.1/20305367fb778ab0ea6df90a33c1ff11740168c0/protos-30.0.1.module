@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.android.tools.analytics-library",
+    "module": "protos",
+    "version": "30.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-java",
+          "version": {
+            "requires": "3.10.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "protos-30.0.1.jar",
+          "url": "protos-30.0.1.jar",
+          "size": 4898586,
+          "sha512": "4f85e136d4e04de7f820df30d4d5c1edfe6046c568d2b4169c84679af44e7723698a467c31fef1f41c27e9e62a7d897fdd7305c67e95a035881bcee0b87bbb69",
+          "sha256": "174aefa3d625169b62c63a57f8fc878009ac5d7c22572d3ed7a9b1dd44486fb0",
+          "sha1": "ee528e68b80e975c8ccb873d6dce13daf1ea9e94",
+          "md5": "9a4c451120eb2963e82183723428be9c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-java",
+          "version": {
+            "requires": "3.10.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "protos-30.0.1.jar",
+          "url": "protos-30.0.1.jar",
+          "size": 4898586,
+          "sha512": "4f85e136d4e04de7f820df30d4d5c1edfe6046c568d2b4169c84679af44e7723698a467c31fef1f41c27e9e62a7d897fdd7305c67e95a035881bcee0b87bbb69",
+          "sha256": "174aefa3d625169b62c63a57f8fc878009ac5d7c22572d3ed7a9b1dd44486fb0",
+          "sha1": "ee528e68b80e975c8ccb873d6dce13daf1ea9e94",
+          "md5": "9a4c451120eb2963e82183723428be9c"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "protos-30.0.1-javadoc.jar",
+          "url": "protos-30.0.1-javadoc.jar",
+          "size": 8365694,
+          "sha512": "8e07ada84a95da87b29823cf1e8499165c3b5640a138d02ca1543d4c2e504332911ca324cbd54f1f684f2f9861c913c050d49cae2a8656be6ac921727507e5f8",
+          "sha256": "4457f47e6442b62523cd8119c9b640d7ebbbf201f6c7cc4c4d841101d02d2ba8",
+          "sha1": "2e3bb085c69a9b2d143a65c035aabb6689bd5807",
+          "md5": "ab48dc8087be4d0629e9029eae0b709a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "protos-30.0.1-sources.jar",
+          "url": "protos-30.0.1-sources.jar",
+          "size": 2023203,
+          "sha512": "62993474d89ac7a1c34d64e1bc708f87e749bae3d10b1274f2a28dfac069866f3fa83730f164f39139be864bf908be043ce6896e3054a3d4f6f5815904c0c02f",
+          "sha256": "0b15407d9c7666ed959ac4d0a265e0288c3db2a9e1dcb6eac0907751a8ab385f",
+          "sha1": "8b56ff6d287be220d3ad07b1fdde892b2ee91225",
+          "md5": "23a07aab4383e0162a0103e23d9cb74e"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.android.tools.build",
+    "module": "aaptcompiler",
+    "version": "7.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.localToProject": "public",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "aaptcompiler-7.0.1.jar",
+          "url": "aaptcompiler-7.0.1.jar",
+          "size": 492003,
+          "sha512": "e66594b8d82c83e237e69613d6872dd65ec1acd6e54a841abee4632fe19940627ec6ceea3311cb977432fd8d9f8a5465f0ac020b8d2c06990f5bf61f7e97d5b0",
+          "sha256": "939ed0d6968f2fd2de4c1431460111b76b9b185c6bc042e91129fcc240a46c96",
+          "sha1": "b9ebdae30d7ecf3d11bd6ef6c811eba7c219520b",
+          "md5": "d1636686b22903fa87c7519609ac2f9e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.localToProject": "public",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.android.tools.build",
+          "module": "aapt2-proto",
+          "version": {
+            "requires": "7.0.1-7396180"
+          }
+        },
+        {
+          "group": "com.android.tools.layoutlib",
+          "module": "layoutlib-api",
+          "version": {
+            "requires": "30.0.1"
+          }
+        },
+        {
+          "group": "com.android.tools",
+          "module": "common",
+          "version": {
+            "requires": "30.0.1"
+          }
+        },
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-java",
+          "version": {
+            "requires": "3.10.0"
+          }
+        },
+        {
+          "group": "com.google.guava",
+          "module": "guava",
+          "version": {
+            "requires": "30.1-jre"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.4.32"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "aaptcompiler-7.0.1.jar",
+          "url": "aaptcompiler-7.0.1.jar",
+          "size": 492003,
+          "sha512": "e66594b8d82c83e237e69613d6872dd65ec1acd6e54a841abee4632fe19940627ec6ceea3311cb977432fd8d9f8a5465f0ac020b8d2c06990f5bf61f7e97d5b0",
+          "sha256": "939ed0d6968f2fd2de4c1431460111b76b9b185c6bc042e91129fcc240a46c96",
+          "sha1": "b9ebdae30d7ecf3d11bd6ef6c811eba7c219520b",
+          "md5": "d1636686b22903fa87c7519609ac2f9e"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "aaptcompiler-7.0.1-javadoc.jar",
+          "url": "aaptcompiler-7.0.1-javadoc.jar",
+          "size": 393911,
+          "sha512": "81a8c07f31b402c447efbbfe26f9c67d8e369cd1ec56de63d642b0a3a3f77bf2a274dbd85edcc9c9943675e8810377f6358695e5ffe2f9908efcbe69ce762e44",
+          "sha256": "8065fb5c9870bed18f63ae6096021cc75b753bb5f16ea9c5b41f481d5fb93c34",
+          "sha1": "7dc5c66d7bb1563606f87bb5e88d7bc3c682b4eb",
+          "md5": "b75d711508640e8522d5a29f813482e0"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "aaptcompiler-7.0.1-sources.jar",
+          "url": "aaptcompiler-7.0.1-sources.jar",
+          "size": 149686,
+          "sha512": "dc2abffb753d0ee20ddce022644609673a5025cf302474471db7705acbbbd9e4f77944745bb06e752ab1fdda4fafffa757924c9b3a9485264593b4ba227a0cc7",
+          "sha256": "a6ddb48db4dc60bafaf99b0a70f07a1582bf1d05c24a99a9f1020b9fefa4c4c5",
+          "sha1": "c05bf21a4376eb6e555216341ddc954ff701cd91",
+          "md5": "a0c1a823b49d29b799dbb15dea584810"
+        }
+      ]
+    }
+  ]
+}

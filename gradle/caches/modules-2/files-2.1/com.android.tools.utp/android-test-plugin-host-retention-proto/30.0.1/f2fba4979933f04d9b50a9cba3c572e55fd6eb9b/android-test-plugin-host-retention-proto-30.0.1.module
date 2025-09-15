@@ -1,0 +1,129 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.android.tools.utp",
+    "module": "android-test-plugin-host-retention-proto",
+    "version": "30.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.localToProject": "public",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.4.32"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "android-test-plugin-host-retention-proto-30.0.1.jar",
+          "url": "android-test-plugin-host-retention-proto-30.0.1.jar",
+          "size": 39328,
+          "sha512": "d9437c9c1c5cf3dd27972fde87bd59fcfea6fec81c7c8f8f4207a699b3d3ab3b73f7cf9f1e163d262adf19ae1001dfdb55fcdd0679aa3ba6eb6d992401acb3eb",
+          "sha256": "7de5a80580e1b8ff6ec297197067dc721fb5665f16cce948170d3d8c8128f4c3",
+          "sha1": "d891d67f0b9e2c8978e15db4b1976ca5ed4c31a3",
+          "md5": "e62e2cc3587cbb4cd62d4a42a1af4d00"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.localToProject": "public",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-java",
+          "version": {
+            "requires": "3.10.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.4.32"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "android-test-plugin-host-retention-proto-30.0.1.jar",
+          "url": "android-test-plugin-host-retention-proto-30.0.1.jar",
+          "size": 39328,
+          "sha512": "d9437c9c1c5cf3dd27972fde87bd59fcfea6fec81c7c8f8f4207a699b3d3ab3b73f7cf9f1e163d262adf19ae1001dfdb55fcdd0679aa3ba6eb6d992401acb3eb",
+          "sha256": "7de5a80580e1b8ff6ec297197067dc721fb5665f16cce948170d3d8c8128f4c3",
+          "sha1": "d891d67f0b9e2c8978e15db4b1976ca5ed4c31a3",
+          "md5": "e62e2cc3587cbb4cd62d4a42a1af4d00"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "android-test-plugin-host-retention-proto-30.0.1-javadoc.jar",
+          "url": "android-test-plugin-host-retention-proto-30.0.1-javadoc.jar",
+          "size": 451214,
+          "sha512": "92577a0385606745c00dad871f37cf56d7606ea170889e279fdbf1a5dab425cd7aa69958a9c78b6e19dccc21d40ec0dea474d8c0f6c74a50264eedca15f2dfa2",
+          "sha256": "42454a9c136f62e5ccba5b20e20ef2e340ca96fe0766ce8d627ecc94bb6008b8",
+          "sha1": "dd8171654961eb6c3da69c53c600e8ef7d2bbfda",
+          "md5": "3805e4e9787c885e805787db99f993c8"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "android-test-plugin-host-retention-proto-30.0.1-sources.jar",
+          "url": "android-test-plugin-host-retention-proto-30.0.1-sources.jar",
+          "size": 16525,
+          "sha512": "1310deecb3489b3d5f0314231e24f940340498ca2011daa4187e56621dab7f49f4fc7f3c35e4265b16fc87fd081c2b449a26e31c02af0fbb7ae839801da3d324",
+          "sha256": "e86db3440510ba85e7fae9f47a8251caa80f9a58c5e3be51b0300bb12ba4841d",
+          "sha1": "c847d98b8895189fd2889d2673350099e12d3fc8",
+          "md5": "1a9e73503f00c9df605974baf2678e02"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+package com.example.chatbot;
+
+public class MessageModel {
+
+    static String SENT_BY_ME ="me";
+    static String SENT_BY_BOT="bot";
+
+
+    String message;
+    String sentBy;
+
+
+    public MessageModel(String message,String sentBy) {
+        this.message=message;
+        this.sentBy=sentBy;
+    }
+
+    public void setSentBy(){
+        this.sentBy=sentBy;
+    }
+
+
+    public String getMessage() {
+        return message;
+    }
+
+    public void setMessage(String message) {
+        this.message = message;
+    }
+
+    public String getSentBy() {
+        return sentBy;
+    }
+}

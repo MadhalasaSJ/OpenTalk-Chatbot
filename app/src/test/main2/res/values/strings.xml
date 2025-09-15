@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ChatBot</string>
+    <string name="Login">login</string>
+    <string name="Signup">SignUp</string>
+    <string name="send">send</string>
+    <string name="LOGIN">button2</string>
+    <string name="SIGNUP">sign</string>
+
+
+
+</resources>
